@@ -1,4 +1,5 @@
 # Dynamic Array Implementation in C++
+
 A custom implementation of a Dynamic Array data structure built from scratch in C++ to master memory management, pointers, and dynamic allocation.
 
 ## Features
